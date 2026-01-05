@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Config and credentials
+config/config.yaml
+config/secrets.yaml
+*.env
+.env.local
+
+# API Keys and Certificates
+*.key
+*.pem
+*.pfx
+*.p12
+credentials/
+
+# Data directories
+data/projects/
+data/sources/
+data/reports/
+data/logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+.cache/
+
+# Reports (ska inte commitas)
+reports/*.pdf
+reports/*.docx
+
+# OS
+Thumbs.db
+.DS_Store

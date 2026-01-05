@@ -1,0 +1,74 @@
+# OSINT Platform Configuration Example
+# Kopiera denna fil till config.yaml och fyll i dina API-nycklar
+
+# AI Assistant
+ai:
+  provider: anthropic  # anthropic, openai
+  api_key: "your-api-key-here"
+  model: "claude-3-5-sonnet-20241022"
+  temperature: 0.3
+
+# API Keys för datainsamling
+api_keys:
+  # Social Media
+  twitter:
+    bearer_token: ""
+    api_key: ""
+    api_secret: ""
+
+  telegram:
+    api_id: ""
+    api_hash: ""
+
+  # Övrigt
+  scb_api: ""  # Om privat API används
+
+# Database
+database:
+  type: sqlite  # sqlite eller postgresql
+  sqlite:
+    path: data/osint.db
+  postgresql:
+    host: localhost
+    port: 5432
+    database: osint_db
+    user: osint_user
+    password: ""
+
+# Logging
+logging:
+  level: INFO  # DEBUG, INFO, WARNING, ERROR
+  file: data/logs/osint.log
+  console: true
+
+# Security
+security:
+  encryption_key: ""  # För känslig data
+  session_timeout: 3600  # Sekunder
+
+# Application
+app:
+  title: "OSINT Intelligence Platform"
+  organization: "Länsstyrelsen Västra Götaland"
+  language: sv
+  timezone: Europe/Stockholm
+
+# Data Collection
+collection:
+  default_timeout: 30
+  rate_limit:
+    requests_per_minute: 60
+  user_agent: "OSINT-Platform/0.1 (Research)"
+
+# Report Generation
+reports:
+  default_format: pdf  # pdf, docx, markdown
+  include_metadata: true
+  watermark: true
+  templates_dir: templates/
+
+# Source Assessment
+source_assessment:
+  use_ai_suggestions: true
+  require_manual_review: true
+  min_sources_for_confirmation: 3
